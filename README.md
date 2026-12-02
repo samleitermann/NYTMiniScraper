@@ -5,7 +5,7 @@ A personal tracker for my [NYT Mini Crossword](https://www.nytimes.com/crossword
 A Rust binary scrapes solve history from the NYT API and writes it to a CSV file. A Python script then reads the CSV and generates a rolling-average trend chart, which is committed back to this repo daily via GitHub Actions.
 
 <!-- last-run:start -->
-**Last updated:** 2026-11-30 at 23:40 UTC
+**Last updated:** 2026-12-02 at 08:17 UTC
 <!-- last-run:end -->
 
 <!-- latest-solve:start -->
